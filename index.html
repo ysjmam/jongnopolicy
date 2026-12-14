@@ -251,6 +251,17 @@ footer{border-top:1px solid var(--line);padding-block:32px;font-size:15px;color:
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
+/* 소장 지난 행보 */
+.career{margin-top:36px;padding:26px 24px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--accent);scroll-margin-top:70px}
+.career h3{font-family:var(--serif);font-size:22px;margin:0 0 6px}.career h3 span{font-family:var(--sans);font-size:14px;font-weight:700;color:var(--muted);margin-left:8px}
+.career-lead{margin:0 0 18px;color:var(--muted);font-size:15.5px}
+.career-cols{display:grid;gap:22px;grid-template-columns:1fr}@media(min-width:860px){.career-cols{grid-template-columns:1fr 1.6fr}}
+.career-col h4{margin:0 0 8px;font-size:15px;letter-spacing:.06em;color:var(--accent)}
+.career-col ul{list-style:none;margin:0;padding:0}
+.career-col li{display:flex;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.5}
+.career-col .d{flex:none;min-width:4.4em;color:var(--muted);font-size:14.5px;font-variant-numeric:tabular-nums}
+.career-col a{text-decoration:none}.career-col a:hover{text-decoration:underline}
+.cvlink{font-size:14px;font-weight:700;color:var(--accent);margin-left:6px;text-decoration:none}
 /* 언론 보도 */
 .press-feat{display:grid;gap:14px;grid-template-columns:1fr;margin-bottom:28px}
 @media(min-width:860px){.press-feat{grid-template-columns:1.3fr 1fr 1fr}}
@@ -440,7 +451,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
           </div>
         </div>
         <p class="src">출처: <a href="https://www.jongnonews.com/news/articleView.html?idxno=2350" target="_blank" rel="noopener">김하영 소장, 종로뉴스 기고 (2026.09.10)</a></p>
-        <p class="related"><b>관련 기사</b><a href="https://www.jongnonews.com/news/articleView.html?idxno=1058" target="_blank" rel="noopener">전통시장 활성화 통해 서민경제 지켜야(2025.07)</a></p>
+        <p class="related"><b>관련 기사</b><a href="https://www.jongnonews.com/news/articleView.html?idxno=1058" target="_blank" rel="noopener">전통시장 활성화 통해 서민경제 지켜야(2025.07)</a> · <a href="https://www.jongnonews.com/news/articleView.html?idxno=363" target="_blank" rel="noopener">골목상권 활성화 기고(2023.05)</a></p>
         <a class="toindex" href="#ag-index">↑ 어젠다 목록</a>
       </article>
 
@@ -471,7 +482,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
           </div>
         </div>
         <p class="src">출처: <a href="https://www.jongnonews.com/news/articleView.html?idxno=2375" target="_blank" rel="noopener">종로뉴스 기고 (2026.09.18)</a> · 연계 활동: 종로정주인구늘리기운동본부(대표 박병철)</p>
-        <p class="related"><b>관련 기사</b><a href="https://www.jongnonews.com/news/articleView.html?idxno=2783" target="_blank" rel="noopener">‘종묘와 다르다’는 말로는 구민 불안 못 덜어(2026.12)</a></p>
+        <p class="related"><b>관련 기사</b><a href="https://www.jongnonews.com/news/articleView.html?idxno=2783" target="_blank" rel="noopener">‘종묘와 다르다’는 말로는 구민 불안 못 덜어(2026.12)</a> · <a href="https://www.jongnonews.com/news/articleView.html?idxno=1341" target="_blank" rel="noopener">주민이 머무는 정비사업을 위해(2025.10)</a> · <a href="https://www.jongnonews.com/news/articleView.html?idxno=274" target="_blank" rel="noopener">규제완화와 제도개선 기고(2023.08)</a></p>
         <a class="toindex" href="#ag-index">↑ 어젠다 목록</a>
       </article>
 
@@ -819,10 +830,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
     <div class="wrap">
       <div class="divider" aria-hidden="true"><span>언론 보도</span></div>
       <h2>언론 보도</h2>
-      <p class="sec-lead">종로구정신문(종로뉴스)에 실린 연구소 소장의 정책 기고와 종로 지역 현안 기사입니다. 연구소 간행물에 이미 실린 글은 위 간행물에서 볼 수 있습니다.</p>
+      <p class="sec-lead">종로구정신문(종로뉴스)에 실린 김하영 소장의 정책 기고(구의원 시절 포함)와 종로 지역 현안 기사입니다. 구의원 시절 수상과 의정 성과는 아래 ‘사람들’의 지난 행보에 모았습니다. 연구소 간행물에 이미 실린 글은 위 간행물에서 볼 수 있습니다.</p>
       <div class="press-feat"><a class="pf" href="https://www.jongnonews.com/news/articleView.html?idxno=2783" target="_blank" rel="noopener"><span class="pf-tag">정책 제안</span><span class="pf-date">2026.12.14</span><b>[김하영의 종로정책] ‘종묘와 다르다’는 말로는 종로 구민의 불안을 덜 수 없다</b><span class="pf-sum">연재 칼럼 「김하영의 종로정책」의 최신 기고입니다.</span><span class="pf-src">종로뉴스에서 읽기 ↗</span></a><a class="pf" href="https://www.jongnonews.com/news/articleView.html?idxno=2758" target="_blank" rel="noopener"><span class="pf-tag">예산 점검</span><span class="pf-date">2026.12.09</span><b>사업은 멈추고 ‘생색내기’ 예산만 남았다… 종로구의회 예결위의 마지막 분발을 촉구한다</b><span class="pf-sum">종로구 예산 심사를 짚은 기고입니다.</span><span class="pf-src">종로뉴스에서 읽기 ↗</span></a><a class="pf" href="https://www.jongnonews.com/news/articleView.html?idxno=2422" target="_blank" rel="noopener"><span class="pf-tag">행정 점검</span><span class="pf-date">2026.10.08</span><b>전임자 지우기가 현장 직원의 생계까지 흔들어서는 안 된다</b><span class="pf-sum">행정의 연속성을 짚은 기고입니다.</span><span class="pf-src">종로뉴스에서 읽기 ↗</span></a></div>
-      <div class="press-tabs" role="group" aria-label="분류별 보기"><button type="button" class="pt on" data-f="all" aria-pressed="true">전체 <span>7</span></button><button type="button" class="pt" data-f="col" aria-pressed="false">기고·칼럼 <span>4</span></button><button type="button" class="pt" data-f="loc" aria-pressed="false">지역 현안 <span>3</span></button></div>
-      <ul class="press-grid" id="press-grid"><li class="pc pc-col" data-c="col"><a href="https://www.jongnonews.com/news/articleView.html?idxno=2783" target="_blank" rel="noopener"><span class="pc-top"><span class="pc-cat">기고·칼럼</span><span class="pc-date">2026.12.14</span></span><span class="pc-title">[김하영의 종로정책] ‘종묘와 다르다’는 말로는 종로 구민의 불안을 덜 수 없다</span><span class="pc-src">종로뉴스 ↗</span></a></li><li class="pc pc-col" data-c="col"><a href="https://www.jongnonews.com/news/articleView.html?idxno=2758" target="_blank" rel="noopener"><span class="pc-top"><span class="pc-cat">기고·칼럼</span><span class="pc-date">2026.12.09</span></span><span class="pc-title">사업은 멈추고 ‘생색내기’ 예산만 남았다… 종로구의회 예결위의 마지막 분발을 촉구한다</span><span class="pc-src">종로뉴스 ↗</span></a></li><li class="pc pc-col" data-c="col"><a href="https://www.jongnonews.com/news/articleView.html?idxno=2681" target="_blank" rel="noopener"><span class="pc-top"><span class="pc-cat">기고·칼럼</span><span class="pc-date">2026.11.21</span></span><span class="pc-title">구민의 목소리를 듣는 일보다 무엇이 더 급한가</span><span class="pc-src">종로뉴스 ↗</span></a></li><li class="pc pc-col" data-c="col"><a href="https://www.jongnonews.com/news/articleView.html?idxno=2422" target="_blank" rel="noopener"><span class="pc-top"><span class="pc-cat">기고·칼럼</span><span class="pc-date">2026.10.08</span></span><span class="pc-title">전임자 지우기가 현장 직원의 생계까지 흔들어서는 안 된다</span><span class="pc-src">종로뉴스 ↗</span></a></li><li class="pc pc-loc" data-c="loc"><a href="https://www.jongnonews.com/news/articleView.html?idxno=1058" target="_blank" rel="noopener"><span class="pc-top"><span class="pc-cat">지역 현안</span><span class="pc-date">2025.07.22</span></span><span class="pc-title">전통시장 활성화 통해 서민경제 지켜야</span><span class="pc-src">종로뉴스 ↗</span></a></li><li class="pc pc-loc" data-c="loc"><a href="https://www.jongnonews.com/news/articleView.html?idxno=112" target="_blank" rel="noopener"><span class="pc-top"><span class="pc-cat">지역 현안</span><span class="pc-date">2024.09.04</span></span><span class="pc-title">중국산 전기버스 잇단 사고… 안전대책은?</span><span class="pc-src">종로뉴스 ↗</span></a></li><li class="pc pc-loc" data-c="loc"><a href="https://www.jongnonews.com/news/articleView.html?idxno=339" target="_blank" rel="noopener"><span class="pc-top"><span class="pc-cat">지역 현안</span><span class="pc-date">2023.10.12</span></span><span class="pc-title">서울시 일방행정에 주민반발 격화</span><span class="pc-src">종로뉴스 ↗</span></a></li></ul>
+      <div class="press-tabs" role="group" aria-label="분류별 보기"><button type="button" class="pt on" data-f="all" aria-pressed="true">전체 <span>10</span></button><button type="button" class="pt" data-f="col" aria-pressed="false">기고·칼럼 <span>7</span></button><button type="button" class="pt" data-f="loc" aria-pressed="false">지역 현안 <span>3</span></button></div>
+      <ul class="press-grid" id="press-grid"><li class="pc pc-col" data-c="col"><a href="https://www.jongnonews.com/news/articleView.html?idxno=2783" target="_blank" rel="noopener"><span class="pc-top"><span class="pc-cat">기고·칼럼</span><span class="pc-date">2026.12.14</span></span><span class="pc-title">[김하영의 종로정책] ‘종묘와 다르다’는 말로는 종로 구민의 불안을 덜 수 없다</span><span class="pc-src">종로뉴스 ↗</span></a></li><li class="pc pc-col" data-c="col"><a href="https://www.jongnonews.com/news/articleView.html?idxno=2758" target="_blank" rel="noopener"><span class="pc-top"><span class="pc-cat">기고·칼럼</span><span class="pc-date">2026.12.09</span></span><span class="pc-title">사업은 멈추고 ‘생색내기’ 예산만 남았다… 종로구의회 예결위의 마지막 분발을 촉구한다</span><span class="pc-src">종로뉴스 ↗</span></a></li><li class="pc pc-col" data-c="col"><a href="https://www.jongnonews.com/news/articleView.html?idxno=2681" target="_blank" rel="noopener"><span class="pc-top"><span class="pc-cat">기고·칼럼</span><span class="pc-date">2026.11.21</span></span><span class="pc-title">구민의 목소리를 듣는 일보다 무엇이 더 급한가</span><span class="pc-src">종로뉴스 ↗</span></a></li><li class="pc pc-col" data-c="col"><a href="https://www.jongnonews.com/news/articleView.html?idxno=2422" target="_blank" rel="noopener"><span class="pc-top"><span class="pc-cat">기고·칼럼</span><span class="pc-date">2026.10.08</span></span><span class="pc-title">전임자 지우기가 현장 직원의 생계까지 흔들어서는 안 된다</span><span class="pc-src">종로뉴스 ↗</span></a></li><li class="pc pc-col" data-c="col"><a href="https://www.jongnonews.com/news/articleView.html?idxno=1341" target="_blank" rel="noopener"><span class="pc-top"><span class="pc-cat">기고·칼럼</span><span class="pc-date">2025.10.28</span></span><span class="pc-title">주민이 머무는 정비사업을 위해</span><span class="pc-src">종로뉴스 ↗</span></a></li><li class="pc pc-loc" data-c="loc"><a href="https://www.jongnonews.com/news/articleView.html?idxno=1058" target="_blank" rel="noopener"><span class="pc-top"><span class="pc-cat">지역 현안</span><span class="pc-date">2025.07.22</span></span><span class="pc-title">전통시장 활성화 통해 서민경제 지켜야</span><span class="pc-src">종로뉴스 ↗</span></a></li><li class="pc pc-loc" data-c="loc"><a href="https://www.jongnonews.com/news/articleView.html?idxno=112" target="_blank" rel="noopener"><span class="pc-top"><span class="pc-cat">지역 현안</span><span class="pc-date">2024.09.04</span></span><span class="pc-title">중국산 전기버스 잇단 사고… 안전대책은?</span><span class="pc-src">종로뉴스 ↗</span></a></li><li class="pc pc-loc" data-c="loc"><a href="https://www.jongnonews.com/news/articleView.html?idxno=339" target="_blank" rel="noopener"><span class="pc-top"><span class="pc-cat">지역 현안</span><span class="pc-date">2023.10.12</span></span><span class="pc-title">서울시 일방행정에 주민반발 격화</span><span class="pc-src">종로뉴스 ↗</span></a></li><li class="pc pc-col" data-c="col"><a href="https://www.jongnonews.com/news/articleView.html?idxno=274" target="_blank" rel="noopener"><span class="pc-top"><span class="pc-cat">기고·칼럼</span><span class="pc-date">2023.08.16</span></span><span class="pc-title">규제완화와 제도개선으로 살기 좋은 종로 만들 것</span><span class="pc-src">종로뉴스 ↗</span></a></li><li class="pc pc-col" data-c="col"><a href="https://www.jongnonews.com/news/articleView.html?idxno=363" target="_blank" rel="noopener"><span class="pc-top"><span class="pc-cat">기고·칼럼</span><span class="pc-date">2023.05.11</span></span><span class="pc-title">골목상권 활성화 통한 지역경제 활성화 견인</span><span class="pc-src">종로뉴스 ↗</span></a></li></ul>
       <div class="press-more-wrap"><button type="button" class="press-more" id="press-more" hidden>더 보기</button></div>
     </div>
   </section>
@@ -839,7 +850,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
             <div class="role">소장 · DIRECTOR</div>
             <h3>김하영</h3>
             <ul class="cv">
-              <li>전) 종로구의원</li>
+              <li>전) 종로구의원 <a class="cvlink" href="#career">지난 행보 보기 ↓</a></li>
               <li>전) 종로장애인단체연합회 이사</li>
               <li>전) 주 나고야 한국총영사관 행정사무원</li>
               <li>현) 박정희정신연구소 종로구회장</li>
@@ -880,6 +891,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
             <p class="aim"><b>담당</b>연구소의 연구 결과와 활동을 주민이 쉽게 볼 수 있도록 알리고, 협력 단체와의 소통을 맡습니다.</p>
           </div>
         </article>
+      </div>
+      <div class="career" id="career">
+        <h3>김하영 소장의 지난 행보 <span>종로구의원 시절</span></h3>
+        <p class="career-lead">구의원으로 일하며 받은 평가와 주요 의정 성과입니다. 연구소의 정책 연구는 이 현장 경험에서 출발합니다.</p>
+        <div class="career-cols">
+          <div class="career-col"><h4>수상</h4><ul><li><span class="d">2026.01</span><a href="https://www.jongnonews.com/news/articleView.html?idxno=1602" target="_blank" rel="noopener">매니페스토 약속대상 2년 연속 최우수상</a></li><li><span class="d">2025.12</span><a href="https://www.jongnonews.com/news/articleView.html?idxno=1470" target="_blank" rel="noopener">2025 대한민국 위민의정대상</a></li><li><span class="d">2025.01</span><a href="https://www.jongnonews.com/news/articleView.html?idxno=487" target="_blank" rel="noopener">제16회 지방의원 매니페스토 약속대상 최우수상</a></li></ul></div>
+          <div class="career-col"><h4>주요 의정 성과</h4><ul><li><span class="d">2025.07</span><a href="https://www.jongnonews.com/news/articleView.html?idxno=1007" target="_blank" rel="noopener">전국 최초 ‘공공보육시설 전용주차구획’ 조례 개정</a></li><li><span class="d">2025.12</span><a href="https://www.jongnonews.com/news/articleView.html?idxno=1463" target="_blank" rel="noopener">평창동 상권 활성화 조례 발의</a></li><li><span class="d">2026.03</span><a href="https://www.jongnonews.com/news/articleView.html?idxno=1830" target="_blank" rel="noopener">강북횡단선 예타 재도전 대비 ‘선제 전략’ 촉구</a></li><li><span class="d">2026.03</span><a href="https://www.jongnonews.com/news/articleView.html?idxno=1838" target="_blank" rel="noopener">강북횡단 지하도시고속도로 정책협의체 위원</a></li><li><span class="d">2025.11</span><a href="https://www.jongnonews.com/news/articleView.html?idxno=1434" target="_blank" rel="noopener">세운4구역 재개발·종묘 경관 보존 자유발언</a></li><li><span class="d">2025.08</span><a href="https://www.jongnonews.com/news/articleView.html?idxno=1139" target="_blank" rel="noopener">자연경관지구 규제 완화 주민 간담회</a></li><li><span class="d">2025.01</span><a href="https://www.jongnonews.com/news/articleView.html?idxno=515" target="_blank" rel="noopener">지역 현안 해결을 위한 서울시 예산 확보</a></li><li><span class="d">2024.11</span><a href="https://www.jongnonews.com/news/articleView.html?idxno=291" target="_blank" rel="noopener">종로구의회 예산결산특별위원장 선출</a></li></ul></div>
+        </div>
       </div>
     </div>
   </section>
