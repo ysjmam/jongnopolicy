@@ -250,6 +250,53 @@ footer{border-top:1px solid var(--line);padding-block:32px;font-size:15px;color:
 .foot-brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-family:var(--serif);font-weight:800;font-size:18px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* 최신 현황(강북횡단선) */
+.upd{margin:0 0 30px;background:var(--surface);border:1px solid color-mix(in srgb,var(--accent) 28%,var(--line));box-shadow:0 1px 0 var(--line)}
+.upd-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:14px 22px;background:var(--band);color:var(--band-ink)}
+.upd-badge{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:800;letter-spacing:.08em;background:var(--accent);color:var(--accent-ink);padding:4px 10px;border-radius:999px}
+.upd-badge::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;animation:updPulse 1.8s ease-in-out infinite}
+@keyframes updPulse{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.upd-badge::before{animation:none}}
+.upd-top .when{font-size:14px;color:var(--band-muted)}
+.upd-body{padding:24px 22px 22px}
+.brief .upd-title{font-family:var(--serif);font-size:clamp(21px,2.8vw,26px);line-height:1.4;margin:0 0 8px;color:var(--ink);letter-spacing:-.01em}
+.upd-title em{font-style:normal;color:var(--accent);background:linear-gradient(transparent 62%,color-mix(in srgb,var(--accent) 16%,transparent) 0)}
+.brief .upd-lead{margin:0 0 24px;font-size:16.5px;color:var(--muted)}
+.rsteps{list-style:none;margin:0 0 26px;padding:0;display:grid;gap:0}
+.rsteps li{position:relative;padding:0 0 18px 34px}
+.rsteps li::before{content:"";position:absolute;left:7px;top:22px;bottom:-4px;width:2px;background:var(--line)}
+.rsteps li:last-child::before{display:none}
+.rsteps .dot{position:absolute;left:0;top:5px;width:16px;height:16px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--surface)}
+.rsteps .s-when{display:block;font-size:13.5px;font-weight:700;letter-spacing:.04em;color:var(--muted)}
+.rsteps .s-what{display:block;font-size:16.5px;font-weight:700;color:var(--ink);line-height:1.5}
+.rsteps .s-sub{display:block;font-size:15px;color:var(--muted);line-height:1.55;margin-top:2px}
+.rsteps li.done .dot{background:color-mix(in srgb,var(--ink) 35%,var(--surface))}
+.rsteps li.done .s-what{color:var(--muted);font-weight:600}
+.rsteps li.now .dot{background:var(--accent);box-shadow:0 0 0 4px var(--surface),0 0 0 7px color-mix(in srgb,var(--accent) 30%,transparent)}
+.rsteps li.now .s-what{color:var(--accent)}
+.rsteps li.now .s-box{display:block;margin-top:8px;padding:10px 14px;background:color-mix(in srgb,var(--accent) 7%,var(--surface));border:1px solid color-mix(in srgb,var(--accent) 25%,var(--line));font-size:15px;color:var(--ink);line-height:1.6}
+.rsteps li.next .dot{background:var(--surface);border:2px dashed color-mix(in srgb,var(--ink) 40%,var(--surface))}
+.rsteps .gate{display:inline-block;margin-left:6px;font-size:12px;font-weight:800;letter-spacing:.04em;padding:1px 8px;border-radius:999px;border:1px solid currentColor;vertical-align:2px}
+@media(min-width:860px){
+ .rsteps{grid-template-columns:repeat(5,1fr);gap:0 14px}
+ .rsteps li{padding:30px 0 0 0}
+ .rsteps li::before{left:16px;right:-14px;top:7px;bottom:auto;width:auto;height:2px}
+ .rsteps .dot{top:0}
+ .rsteps li.now .s-box{margin-right:4px}
+}
+.upd-grid{display:grid;gap:14px;grid-template-columns:1fr;margin-bottom:18px}
+@media(min-width:760px){.upd-grid{grid-template-columns:1fr 1fr}}
+.upd-card{padding:16px 18px;border:1px solid var(--line);background:color-mix(in srgb,var(--bg) 60%,var(--surface))}
+.upd-card h5{margin:0 0 8px;font-size:14.5px;letter-spacing:.06em;color:var(--accent)}
+.upd-card ul{margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:15.5px;color:var(--ink);line-height:1.55}
+.upd-card li{padding-left:22px;position:relative}
+.upd-card.ok li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
+.upd-card.wait li::before{content:"?";position:absolute;left:2px;color:var(--muted);font-weight:800}
+.upd-card.wait{border-style:dashed}
+.brief .upd-foot{margin:0;padding-top:14px;border-top:1px solid var(--line);font-size:15.5px;color:var(--muted)}
+.upd-foot b{color:var(--ink)}
+.ag-index .new{align-self:flex-start;font-size:12px;font-weight:800;letter-spacing:.06em;color:var(--accent-ink);background:var(--accent);padding:1px 8px;border-radius:999px;margin-top:4px}
 </style>
 </head>
 <body>
@@ -329,7 +376,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
         <a href="#ag-tour"><span class="no">01</span><span class="tg">관광</span><b>종로 관광수익 1% 찾기</b><span class="sm">관광객 565만여 명, 지역에 돌아오는 몫은 얼마인지 묻습니다.</span></a>
         <a href="#ag-pop"><span class="no">02</span><span class="tg">정주인구</span><b>붐비는 종로, 비어 가는 동네</b><span class="sm">방문객은 늘어도 주민이 줄어드는 원인을 확인합니다.</span></a>
         <a href="#ag-road"><span class="no">03</span><span class="tg">교통·재원</span><b>이화사거리~종로5가역, 끊긴 한 구간</b><span class="sm">끊긴 도로 한 구간을 잇는 방안과 재원을 정리합니다.</span></a>
-        <a href="#rail"><span class="no">04</span><span class="tg">교통·균형발전</span><b>평창·부암동 철도교통 사각지대</b><span class="sm">철도역 접근 20분 이상, 강북횡단선 재추진을 점검합니다.</span></a>
+        <a href="#rail-update"><span class="no">04</span><span class="tg">교통·균형발전</span><b>평창·부암동 철도교통 사각지대</b><span class="sm">강북횡단선, 대도시권광역교통위원회 검토 중. 연말~내년 초 확정·고시 예정입니다.</span><span class="new">12.4 최신 현황</span></a>
         <a href="#ag-admin"><span class="no">05</span><span class="tg">행정 투명성</span><b>창신9·10구역, 절차는 공개</b><span class="sm">자문회의 자료와 절차의 공개를 요구합니다.</span></a>
         <a href="#club"><span class="no">06</span><span class="tg">참여 어젠다</span><b>종로정책연구소 1퍼센트클럽</b><span class="sm">월 5,000원(예정)으로 관광수익 환원 연구에 참여합니다.</span></a>
         <a href="#movement"><span class="no">07</span><span class="tg">참여 어젠다</span><b>종로정주인구늘리기운동본부</b><span class="sm">정주인구를 늘리는 현장 활동에 함께합니다.</span></a>
@@ -447,6 +494,31 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 
       <article class="brief" id="rail">
         <div class="brief-head"><span class="tag">교통·균형발전</span><h3>평창·부암동, 철도교통 사각지대를 잇는 길</h3></div>
+        <section class="upd" id="rail-update" aria-label="강북횡단선 최신 현황">
+          <div class="upd-top"><span class="upd-badge">최신 현황</span><span class="when">2026년 12월 4일 · 종로정책연구소가 서울시 교통정책과에 직접 확인</span></div>
+          <div class="upd-body">
+            <p class="upd-title">강북횡단선, 지금 <em>국토교통부 대도시권광역교통위원회 검토 중</em>입니다</p>
+            <p class="upd-lead">올해 말 또는 내년 초 최종 확정·고시될 예정입니다. 다만 (가칭) 상명대역·평창역 유지 여부는 아직 공개되지 않았습니다.</p>
+            <ol class="rsteps">
+              <li class="done"><span class="dot"></span><span class="s-when">2024년 6월</span><span class="s-what">예비타당성조사 미통과</span><span class="s-sub">기획재정부 예타를 통과하지 못함</span></li>
+              <li class="done"><span class="dot"></span><span class="s-when">2026년 6월</span><span class="s-what">서울시 계획(안) 발표</span><span class="s-sub">사업성 보완, 정거장 19개 → 17개 조정</span></li>
+              <li class="done"><span class="dot"></span><span class="s-when">2026년 8월 12일</span><span class="s-what">대도시권광역교통위원회에 승인 신청</span></li>
+              <li class="now"><span class="dot"></span><span class="s-when">지금 → 올해 말~내년 초</span><span class="s-what">위원회 확정·고시 <span class="gate">1차 관문</span></span><span class="s-box">도시철도망 계획 최종 반영 여부와 노선·정거장 윤곽이 정해집니다.</span></li>
+              <li class="next"><span class="dot"></span><span class="s-when">내년 이후</span><span class="s-what">예타 재신청 → 기본계획·실시설계 <span class="gate">2차 관문</span></span><span class="s-sub">여기까지 마쳐야 실제 역 위치와 착공 여부가 최종 확정됩니다.</span></li>
+            </ol>
+            <div class="upd-grid">
+              <div class="upd-card ok"><h5>확인된 것</h5><ul>
+                <li>정거장 19개 → 17개로 조정한 ‘제3차 서울특별시 도시철도망 구축계획(안)’ 승인 신청(8월 12일)</li>
+                <li>대도시권광역교통위원회가 계획안 검토 중, 올해 말~내년 초 확정·고시 예정</li>
+              </ul></div>
+              <div class="upd-card wait"><h5>아직 공개되지 않은 것</h5><ul>
+                <li>축소되는 2개 정거장이 어디인지</li>
+                <li>종로구 구간 (가칭) 상명대역·평창역 유지 여부</li>
+              </ul></div>
+            </div>
+            <p class="upd-foot"><b>부암동·평창동·신영동</b> 일대 주민분들의 교통 불편 해소와 직결된 사안인 만큼, 대도시권광역교통위원회 고시가 발표되는 대로 정확한 내용을 다시 확인해 바로 말씀드리겠습니다.</p>
+          </div>
+        </section>
         <div class="brief-cols">
           <div>
             <h4>무엇이 문제인가</h4>
