@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jongnopolicy.com/sitemap.xml
