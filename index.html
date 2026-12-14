@@ -254,11 +254,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 /* 최신 현황(강북횡단선) */
 .upd{margin:0 0 30px;background:var(--surface);border:1px solid color-mix(in srgb,var(--accent) 28%,var(--line));box-shadow:0 1px 0 var(--line)}
 .upd-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:14px 22px;background:var(--band);color:var(--band-ink)}
-.upd-badge{display:inline-flex;align-items:center;gap:7px;font-size:14.5px;font-weight:800;letter-spacing:.08em;background:var(--accent);color:var(--accent-ink);padding:4px 10px;border-radius:999px}
-.upd-badge::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;animation:updPulse 1.8s ease-in-out infinite}
+.upd-badge{display:inline-flex;align-items:center;gap:8px;font-size:19.5px;font-weight:800;letter-spacing:.06em;background:var(--accent);color:var(--accent-ink);padding:4px 10px;border-radius:999px}
+.upd-badge::before{content:"";width:10px;height:10px;border-radius:50%;background:currentColor;animation:updPulse 1.8s ease-in-out infinite}
 @keyframes updPulse{50%{opacity:.25}}
 @media (prefers-reduced-motion:reduce){.upd-badge::before{animation:none}}
-.upd-top .when{font-size:16.5px;font-weight:600;color:var(--band-ink)}
+.upd-top .when{font-size:21px;font-weight:600;color:var(--band-ink);line-height:1.45}
+@media(max-width:480px){.upd-top .when{font-size:18px}.upd-badge{font-size:16px}.upd-top .sep{display:none}.upd-top .by{display:block}}
 .upd-body{padding:24px 22px 22px}
 .brief .upd-title{font-family:var(--serif);font-size:clamp(21px,2.8vw,26px);line-height:1.4;margin:0 0 8px;color:var(--ink);letter-spacing:-.01em}
 .upd-title em{font-style:normal;color:var(--accent);background:linear-gradient(transparent 62%,color-mix(in srgb,var(--accent) 16%,transparent) 0)}
@@ -495,7 +496,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
       <article class="brief" id="rail">
         <div class="brief-head"><span class="tag">교통·균형발전</span><h3>평창·부암동, 철도교통 사각지대를 잇는 길</h3></div>
         <section class="upd" id="rail-update" aria-label="강북횡단선 최신 현황">
-          <div class="upd-top"><span class="upd-badge">최신 현황</span><span class="when">2026년 12월 4일 · 종로정책연구소가 서울시 교통정책과에 직접 확인</span></div>
+          <div class="upd-top"><span class="upd-badge">최신 현황</span><span class="when">2026년 12월 4일<span class="sep"> · </span><span class="by">종로정책연구소가 서울시 교통정책과에 직접 확인</span></span></div>
           <div class="upd-body">
             <p class="upd-title">강북횡단선, 지금 <em>국토교통부 대도시권광역교통위원회 검토 중</em>입니다</p>
             <p class="upd-lead">2026년 말 또는 2027년 초 최종 확정·고시될 예정입니다.<sup class="fn"><a href="#src-5">[5]</a></sup> 다만 (가칭) 상명대역·평창역 유지 여부는 아직 공개되지 않았습니다.</p>
